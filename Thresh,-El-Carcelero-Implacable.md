@@ -13,7 +13,7 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/thresh/) m
 
 ## Pasiva: Condenación ![p](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/passive/Thresh_Passive.png) 
 
-[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) puede cosechar las almas de los enemigos que mueran cerca de él. Al hacerlo, obtiene permanentemente armadura y poder de habilidad.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) puede cosechar las **almas** de los enemigos que mueran cerca de él. Al hacerlo, obtiene permanentemente armadura y poder de habilidad.
 
 ## Q: Sentencia de muerte ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/ThreshQ.png)
 
@@ -21,7 +21,7 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/thresh/) m
 
 **Alcance**: 1075 unidades
 
-[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza su guadaña, que inflige 80/120/160/200/240 (+50% Poder de Habilidad) de daño mágico, otorga visión verdadera y aturde a la primera unidad impactada, de forma que tira de ella durante 1.5 s.Reactivar esta habilidad hará que Thresh se lance hacia el enemigo apresado.El enfriamiento de Sentencia de muerte se reduce en 3 s si impacta sobre un enemigo.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza su guadaña, que inflige 80/120/160/200/240 (+50% Poder de Habilidad) de daño mágico, otorga visión verdadera y aturde a la primera unidad impactada, de forma que tira de ella durante 1.5 segundos. Reactivar esta habilidad hará que [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) se lance hacia el enemigo apresado. El enfriamiento de Sentencia de muerte se reduce en 3 segundos si impacta sobre un enemigo.
 
 ## W: Camino oscuro ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianW.png)
 
