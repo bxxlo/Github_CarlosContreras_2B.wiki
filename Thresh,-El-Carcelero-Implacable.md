@@ -11,17 +11,17 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/thresh/) m
 
 # **Habilidades**
 
-## Pasiva: Balas de luz ![p](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/passive/Lucian_Passive.png) 
+## Pasiva: Condenación ![p](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/passive/Thresh_Passive.png) 
 
-Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) será un ataque doble.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) puede cosechar las almas de los enemigos que mueran cerca de él. Al hacerlo, obtiene permanentemente armadura y poder de habilidad.
 
-## Q: Sentencia de muerte ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
+## Q: Sentencia de muerte ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/ThreshQ.png)
 
-**Coste**: 50/60/70/80/90 Maná
+**Coste**: 70 Maná
 
-**Alcance**: 500 unidades
+**Alcance**: 1075 unidades
 
-
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza su guadaña, que inflige 80/120/160/200/240 (+50% Poder de Habilidad) de daño mágico, otorga visión verdadera y aturde a la primera unidad impactada, de forma que tira de ella durante 1.5 s.Reactivar esta habilidad hará que Thresh se lance hacia el enemigo apresado.El enfriamiento de Sentencia de muerte se reduce en 3 s si impacta sobre un enemigo.
 
 ## W: Camino oscuro ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianW.png)
 
