@@ -29,7 +29,7 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/thresh/) m
 
 **Alcance**: 950 unidades
 
-[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza la linterna hacia una ubicación. Si un aliado hace clic sobre ella, [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) atraerá a ambos hacia él. La linterna otorga un escudo que dura 4 segundos y absorbe hasta 60/100/140/180/220 (+ % de [**almas**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#pasiva-condenaci%C3%B3n-) recogidas) de daño a [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) y a un aliado si están cerca de ella. El valor del escudo progresa según la cantidad de [**almas**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#pasiva-condenaci%C3%B3n-)vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvque [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) haya recogido.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza la linterna hacia una ubicación. Si un aliado hace clic sobre ella, [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) atraerá a ambos hacia él. La linterna otorga un escudo que dura 4 segundos y absorbe hasta 60/100/140/180/220 (+ % de [**almas**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#pasiva-condenaci%C3%B3n-) recogidas) de daño a [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) y a un aliado si están cerca de ella. El valor del escudo progresa según la cantidad de [**almas**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#pasiva-condenaci%C3%B3n-) que [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) haya recogido.
 
 ## E: Persecución implacable ![e](http://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianE.png)
 
@@ -37,15 +37,15 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/thresh/) m
 
 **Alcance**: 445 unidades
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se desplaza a gran velocidad una corta distancia. Cuando [**Balas de luz**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#pasiva-balas-de-luz-) alcanza a un enemigo, el enfriamiento de [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) se reduce 1 segundo (se dobla a 2 segundos contra campeones).
 
-## R: El sacrificio ![r](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianR.png)
+
+## R: La caja ![r](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/ThreshRPenta.png)
 
 **Coste**: 100 Maná
 
-**Alcance**: 1400 unidades
+**Alcance**: 450 unidades
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se mueve libremente mientras dispara muy rápido en una dirección única durante 3 segundos. Estos disparos impactan en el primer enemigo golpeado, e infligen 60 (+10% Poder de Habilidad) (+25% de daño de ataque total) de daño físico. [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) inflige 200% de daño a los súbditos. Lucian puede usar [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) durante [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-). Se puede volver a activar [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) para cancelarlo.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) crea una prisión de muros espectrales a su alrededor. Los campeones enemigos que atraviesen un muro sufrirán 250/400/550 (+100% poder de habilidad) de daño mágico y se verán ralentizados un 99% durante 2 segundos, pero lo romperán. Tras romper un muro, el resto de los muros no infligen daño y ralentizan la mitad de tiempo. Un enemigo no podrá sufrir los efectos de varios muros a la vez.
 
 # **Aspectos**
 
