@@ -1,6 +1,6 @@
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) es un tirador el cual tiene la función de realizar el daño para poder ganar las peleas de equipo con sus rápidas ráfagas de ataques básicos y habilidades. 
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) es un apoyo que se caracteriza por la gran cantidad de herramientas que dispone para mantener a raya a los enemigos mientras protege o ayuda sus aliados a conseguir muertes.
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) destaca por su gran movilidad y potencial de outplayear al enemigo, gracias a todo el daño explosivo que tiene por su pasiva, [**Balas de luz**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#pasiva-balas-de-luz-).
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) es el apoyo playmaker por excelencia, ya que puede realizar infinidad de jugadas clave en la partida gracias a su Q, Sentencia de muerte, además de poder proteger a los aliados de las amenazas enemigas mucho mejor que la gran mayoría de apoyos del juego, pero para poder jugar a [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) bien requiere de un poco de práctica.
 
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Thresh_0.jpg)
 
@@ -15,7 +15,7 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/lucian/) m
 
 Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) será un ataque doble.
 
-## Q: Luz lacerante ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
+## Q: Sentencia De Muerte ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
 
 **Coste**: 50/60/70/80/90 Maná
 
