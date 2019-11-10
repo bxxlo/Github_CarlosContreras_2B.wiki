@@ -1,6 +1,6 @@
 [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) es un apoyo que se caracteriza por la gran cantidad de herramientas que dispone para mantener a raya a los enemigos mientras protege o ayuda sus aliados a conseguir muertes.
 
-[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) es el apoyo playmaker por excelencia, ya que puede realizar infinidad de jugadas clave en la partida gracias a su Q, Sentencia de muerte, además de poder proteger a los aliados de las amenazas enemigas mucho mejor que la gran mayoría de apoyos del juego, pero para poder jugar a [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) bien requiere de un poco de práctica.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) es el apoyo playmaker por excelencia, ya que puede realizar infinidad de jugadas clave en la partida gracias a su Q, [**Sentencia de muerte**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#q-sentencia-de-muerte-), y su W,  además de poder proteger a los aliados de las amenazas enemigas mucho mejor que la gran mayoría de apoyos del juego, pero para poder jugar a [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) bien requiere de un poco de práctica.
 
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Thresh_0.jpg)
 
@@ -23,7 +23,7 @@ Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](htt
 
 
 
-## W: Resplandor ardiente ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianW.png)
+## W: Camino oscuro ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianW.png)
 
 **Coste**: 70 Maná
 
