@@ -51,20 +51,20 @@ Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](htt
 
 Estos son los aspectos que se pueden comprar del campeón:
 
-
+**Lucian Mercenario**
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_1.jpg)
 
-
+**Lucian Delantero**
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_2.jpg)
 
-
+**PROYECTO: Lucian**
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_6.jpg)
 
-
+**Lucian Buscacorazones**
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_7.jpg)
 
-
+**Lucian Solo Ante El Peligro**
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_8.jpg)
 
-
+**Lucian Demacia Vice**
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_9.jpg)
