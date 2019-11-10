@@ -3,15 +3,19 @@
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Senna_0.jpg)
 
 # **Historia del campeón**
-Maldita desde que era apenas una niña y perseguida por la **Niebla Negra**, [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) se unió a una orden sagrada conocida como los **Centinelas de la Luz** y pasó años luchando sin descanso junto a [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) hasta que fue asesinada y encerrada en el interior de la linterna del cruel espectro conocido como [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable). Se negó a perder la esperanza y, en el interior de su prisión, aprendió a servirse de la **Niebla Negra** para regresar al mundo de los vivos, cambiada para siempre. Ahora, armada con luz y oscuridad, [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) busca la forma de poner fin a la **Niebla Negra** y hacer que se vuelva contra sí misma. Con cada disparo de su arma reliquia, le otorga el descanso eterno a las almas que agonizan en su interior.
+Maldita desde que era apenas una niña y perseguida por la **Niebla Negra**, [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) se unió a una orden sagrada conocida como los **Centinelas de la Luz** y pasó años luchando sin descanso junto a [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) hasta que fue asesinada y encerrada en el interior de la linterna del cruel espectro conocido como [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable). Se negó a perder la esperanza y, en el interior de su prisión, aprendió a servirse de la **Niebla** para regresar al mundo de los vivos, cambiada para siempre. Ahora, armada con luz y oscuridad, [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) busca la forma de poner fin a la **Niebla Negra** y hacer que se vuelva contra sí misma. Con cada disparo de su arma reliquia, le otorga el descanso eterno a las almas que agonizan en su interior.
 
 Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/senna/) muestra más historia sobre la campeona, y en esta [**cinemática**](https://www.youtube.com/watch?v=ZjvDFvzfxsQ) podemos ver el último enfrentamiento entre [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) y [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable), y la tan esperada aparición de [**Senna**]( https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora).
 
 # **Habilidades**
 
-## Pasiva: Balas de luz ![p](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/passive/Lucian_Passive.png) 
+## Pasiva: Absolución ![](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/passive/Senna_Passive.Senna.png) 
 
-Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) será un ataque doble.
+[**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) puede atacar almas que aparecen de enemigos muertos, para absorber su **Niebla**. También puede extraer **Niebla** de campeones a los que ataca dos veces seguidas, haciendo un 1% de la vida actual del enemigo como daño físico (4 segundos de enfriamiento por objetivo).
+
+Cada carga de **Niebla** da 1 de daño de ataque. Cada 20 cargas de **Niebla** [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) gana 25 de rango de ataque y 15% de probablilidades de impacto crítico. El 35% del impacto crítico que sobrepase el límite se convertirá en robo de vida.
+
+Los ataques del cañón reliquia de [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) tardan más en dispararse, infligen daño adicional y le otorgan un 10% de la velocidad de movimiento de su objetivo durante un breve período de tiempo.
 
 ## Q: Luz lacerante ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
 
