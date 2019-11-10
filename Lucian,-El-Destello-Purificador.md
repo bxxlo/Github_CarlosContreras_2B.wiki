@@ -45,4 +45,26 @@ Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](htt
 
 **Alcance**: 1400 unidades
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se mueve libremente mientras dispara muy rápido en una dirección única durante 3 segundos. Estos disparos impactan en el primer enemigo golpeado, e infligen 60 (+ Poder de Habilidad) (+ de daño de ataque adicional) de daño físico. [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) inflige 200% de daño a los súbditos. Lucian puede usar [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) durante [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-). Se puede volver a activar [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) para cancelarlo.
+[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se mueve libremente mientras dispara muy rápido en una dirección única durante 3 segundos. Estos disparos impactan en el primer enemigo golpeado, e infligen 60 (+10% Poder de Habilidad) (+25% de daño de ataque total) de daño físico. [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) inflige 200% de daño a los súbditos. Lucian puede usar [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) durante [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-). Se puede volver a activar [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) para cancelarlo.
+
+# **Aspectos**
+
+Estos son los aspectos que se pueden comprar del campeón:
+
+
+![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_1.jpg)
+
+
+![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_2.jpg)
+
+
+![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_6.jpg)
+
+
+![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_7.jpg)
+
+
+![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_8.jpg)
+
+
+![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Lucian_9.jpg)
