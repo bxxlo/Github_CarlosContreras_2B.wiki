@@ -38,3 +38,11 @@ Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](htt
 **Alcance**: 445 unidades
 
 [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se desplaza a gran velocidad una corta distancia. Cuando [**Balas de luz**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#pasiva-balas-de-luz-) alcanza a un enemigo, el enfriamiento de [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) se reduce 1 segundo (se dobla a 2 segundos contra campeones).
+
+## R: El sacrificio ![r](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianR.png)
+
+**Coste**: 100 Maná
+
+**Alcance**: 1400 unidades
+
+[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se mueve libremente mientras dispara muy rápido en una dirección única durante 3 segundos. Estos disparos impactan en el primer enemigo golpeado, e infligen 60 (+ Poder de Habilidad) (+ de daño de ataque adicional) de daño físico. El sacrificio inflige 200% de daño a los súbditos. Lucian puede usar [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) durante El sacrificio. Se puede volver a activar El sacrificio para cancelarlo.
