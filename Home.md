@@ -2,4 +2,4 @@ En esta [Wiki](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki) hablarem
 
 Los campeones en cuestión son: [Lucian](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador), [Senna](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) y [Thresh](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable)
 
-![](file:///C:/Users/carco/Desktop/1.jpg)
+![](https://imgur.com/a/5gBXj19)
