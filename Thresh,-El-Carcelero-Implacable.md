@@ -15,7 +15,7 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/lucian/) m
 
 Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) será un ataque doble.
 
-## Q: Sentencia De Muerte ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
+## Q: Sentencia de muerte ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
 
 **Coste**: 50/60/70/80/90 Maná
 
