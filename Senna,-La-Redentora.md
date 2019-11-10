@@ -2,7 +2,7 @@
 
 ![](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Senna_0.jpg)
 
-# **Historia del campeón**
+# **Historia de la campeona**
 Maldita desde que era apenas una niña y perseguida por la **Niebla Negra**, [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) se unió a una orden sagrada conocida como los **Centinelas de la Luz** y pasó años luchando sin descanso junto a [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) hasta que fue asesinada y encerrada en el interior de la linterna del cruel espectro conocido como [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable). Se negó a perder la esperanza y, en el interior de su prisión, aprendió a servirse de la **Niebla** para regresar al mundo de los vivos, cambiada para siempre. Ahora, armada con luz y oscuridad, [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) busca la forma de poner fin a la **Niebla Negra** y hacer que se vuelva contra sí misma. Con cada disparo de su arma reliquia, le otorga el descanso eterno a las almas que agonizan en su interior.
 
 Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/senna/) muestra más historia sobre la campeona, y en esta [**cinemática**](https://www.youtube.com/watch?v=ZjvDFvzfxsQ) podemos ver el último enfrentamiento entre [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) y [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable), y la tan esperada aparición de [**Senna**]( https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora).
