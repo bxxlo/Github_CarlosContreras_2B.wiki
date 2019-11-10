@@ -17,37 +17,37 @@ Cada carga de **Niebla** da 1 de daño de ataque. Cada 20 cargas de **Niebla** [
 
 Los ataques del cañón reliquia de [**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) tardan más en dispararse, infligen daño adicional y le otorgan un 10% de la velocidad de movimiento de su objetivo durante un breve período de tiempo.
 
-## Q: Luz lacerante ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
+## Q: Oscuridad lacerante ![](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/SennaQ.png)
 
-**Coste**: 50/60/70/80/90 Maná
+**Coste**: 70/80/90/100/110 Maná
 
-**Alcance**: 500 unidades
+**Alcance**: 600 unidades
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) dispara un rayo de luz lacerante a través de una unidad enemiga, lo que inflige 85/120/155/190/225 (60/75/90/105/120% de daño de ataque adicional) de daño físico a los enemigos en una línea. El tiempo de lanzamiento de Luz lacerante se va reduciendo ligeramente a medida que [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) sube de nivel.
+[**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) lanza un proyectil de sombra que alcanza a un aliado o a un enemigo. Los enemigos alcanzados reciben 170 (+ % daño de ataque adicional) de daño físico. Los campeones aliados golpeados recuperan 120 (+ % poder de hablilidad) (+ % daño de ataque adicional) de vida. Los ataques básicos reducen el enfriamiento de Oscuridad lacerante en 1 segundo.
 
-## W: Resplandor ardiente ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianW.png)
+## W: Último abrazo ![](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/SennaW.png)
+
+**Coste**: 50/55/60/65/70 Maná
+
+**Alcance**: 1150 unidades
+
+[**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) ordena a la Niebla Negra que avance, lo que inflige 70/115/160/205/250 (+ % daño de ataque) de daño físico al primer enemigo alcanzado. Tras 1 segundo, el objetivo y todos los enemigos cercanos quedan inmovilizados durante 1.45/1.65/1.85/2.05/2.25 segundos.
+
+## E: Maldición de la Niebla Negra ![](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/SennaE.png)
 
 **Coste**: 70 Maná
 
-**Alcance**: 900 unidades
+**Alcance**: 450 unidades
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) realiza un disparo que explota en forma de estrella cuando golpea a un enemigo o llega al final de su recorrido. Esta explosión inflige 75/110/145/180/215 (+90% Poder de Habilidad) de daño mágico, marca a los enemigos durante 6 segundos y los revela brevemente. Cuando [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) o sus aliados dañan a un objetivo marcado, [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) obtiene 60/65/70/75/80 de velocidad de movimiento durante 1 segundo.
+[**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) se disuelve en una nube de niebla durante 6/6.5/7/7.5/8 segundos y se transforma en un espectro. Los campeones aliados que se adentren en la niebla quedan camuflados y se convierten en espectros cuando abandonan la zona. Los espectros obtienen un 20% de velocidad de movimiento adicional, no se podrán seleccionar como objetivos y ocultarán su identidad siempre y cuando no haya ningún campeón enemigo cerca.
 
-## E: Persecución implacable ![e](http://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianE.png)
-
-**Coste**: 40/30/20/10/0 Maná
-
-**Alcance**: 445 unidades
-
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se desplaza a gran velocidad una corta distancia. Cuando [**Balas de luz**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#pasiva-balas-de-luz-) alcanza a un enemigo, el enfriamiento de [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) se reduce 1 segundo (se dobla a 2 segundos contra campeones).
-
-## R: El sacrificio ![r](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianR.png)
+## R: Sombra del amanecer ![](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/SennaR.png)
 
 **Coste**: 100 Maná
 
-**Alcance**: 1400 unidades
+**Alcance**: 25000 unidades
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se mueve libremente mientras dispara muy rápido en una dirección única durante 3 segundos. Estos disparos impactan en el primer enemigo golpeado, e infligen 60 (+10% Poder de Habilidad) (+25% de daño de ataque total) de daño físico. [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) inflige 200% de daño a los súbditos. Lucian puede usar [**Persecución implacable**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#e-persecuci%C3%B3n-implacable-) durante [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-). Se puede volver a activar [**El sacrificio**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador#r-el-sacrificio-) para cancelarlo.
+[**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) lanza un rayo de luz de alcance global. Los campeones enemigos alcanzados reciben 250/375/500 (+ % poder de hablilidad) (+ % daño de ataque) de daño físico. Los campeones aliados dentro del área mayor reciben un escudo que dura 3 segundos y absorbe 120/160/200 de daño (+ % poder de habilidad) (+ % cargas de niebla recogida). El tamaño del escudo aumenta en función de la cantidad de niebla que Senna haya reunido.
 
 # **Aspectos**
 
