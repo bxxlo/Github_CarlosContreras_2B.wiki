@@ -47,7 +47,7 @@ Los ataques del cañón reliquia de [**Senna**](https://github.com/bxxlo/Github_
 
 **Alcance**: 25000 unidades
 
-[**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) lanza un rayo de luz de alcance global. Los campeones enemigos alcanzados reciben 250/375/500 (+ % poder de hablilidad) (+ % daño de ataque) de daño físico. Los campeones aliados dentro del área mayor reciben un escudo que dura 3 segundos y absorbe 120/160/200 de daño (+ % poder de habilidad) (+ % cargas de niebla recogida). El tamaño del escudo aumenta en función de la cantidad de niebla que Senna haya reunido.
+[**Senna**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora) lanza un rayo de luz de alcance global. Los campeones enemigos alcanzados reciben 250/375/500 (+ % poder de hablilidad) (+ % daño de ataque) de daño físico. Los campeones aliados dentro del área mayor reciben un escudo que dura 3 segundos y absorbe 120/160/200 de daño (+ % poder de habilidad) (+ % cargas de [**Niebla**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora#pasiva-absoluci%C3%B3n-) recogida). El tamaño del escudo aumenta en función de la cantidad de [**Niebla**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Senna,-La-Redentora#pasiva-absoluci%C3%B3n-) que Senna haya reunido.
 
 # **Aspectos**
 
