@@ -17,8 +17,24 @@ Después de usar una hablilidad, el siguiente ataque básico de [**Lucian**](htt
 
 ## Q: Luz lacerante ![q](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianQ.png)
 
+**Coste**: 50/60/70/80/90 Maná
+
+**Alcance**: 500 unidades
+
 [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) dispara un rayo de luz lacerante a través de una unidad enemiga, lo que inflige 85/120/155/190/225 (60/75/90/105/120% de daño de ataque adicional) de daño físico a los enemigos en una línea. El tiempo de lanzamiento de Luz lacerante se va reduciendo ligeramente a medida que [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) sube de nivel.
 
 ## W: Resplandor ardiente ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianW.png)
 
+**Coste**: 70 Maná
+
+**Alcance**: 900 unidades
+
 [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) realiza un disparo que explota en forma de estrella cuando golpea a un enemigo o llega al final de su recorrido. Esta explosión inflige 75/110/145/180/215 (+90% Poder de Habilidad) de daño mágico, marca a los enemigos durante 6 segundos y los revela brevemente. Cuando [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) o sus aliados dañan a un objetivo marcado, [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) obtiene 60/65/70/75/80 de velocidad de movimiento durante 1 segundo.
+
+## E: Persecución implacable ![e](http://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianE.png)
+
+**Coste**: 40/30/20/10/0 Maná
+
+**Alcance**: 445 unidades
+
+[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) se desplaza a gran velocidad una corta distancia. Cuando **Balas de luz** alcanza a un enemigo, el enfriamiento de Persecución implacable se reduce 1 segundo (se dobla a 2 segundos contra campeones).
