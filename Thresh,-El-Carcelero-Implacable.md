@@ -21,15 +21,15 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/thresh/) m
 
 **Alcance**: 1075 unidades
 
-[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza su guadaña, que inflige 80/120/160/200/240 (+50% Poder de Habilidad) de daño mágico, otorga visión verdadera y aturde a la primera unidad impactada, de forma que tira de ella durante 1.5 segundos. Reactivar esta habilidad hará que [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) se lance hacia el enemigo apresado. El enfriamiento de Sentencia de muerte se reduce en 3 segundos si impacta sobre un enemigo.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza su guadaña, que inflige 80/120/160/200/240 (+50% Poder de Habilidad) de daño mágico, otorga visión verdadera y aturde a la primera unidad impactada, de forma que tira de ella durante 1.5 segundos. Reactivar esta habilidad hará que [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) se lance hacia el enemigo apresado. El enfriamiento de [**Sentencia de muerte**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#q-sentencia-de-muerte-) se reduce en 3 segundos si impacta sobre un enemigo.
 
-## W: Camino oscuro ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianW.png)
+## W: Camino oscuro ![w](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/ThreshW.png)
 
-**Coste**: 70 Maná
+**Coste**: 50/55/60/65/70 Maná
 
-**Alcance**: 900 unidades
+**Alcance**: 950 unidades
 
-[**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) realiza un disparo que explota en forma de estrella cuando golpea a un enemigo o llega al final de su recorrido. Esta explosión inflige 75/110/145/180/215 (+90% Poder de Habilidad) de daño mágico, marca a los enemigos durante 6 segundos y los revela brevemente. Cuando [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) o sus aliados dañan a un objetivo marcado, [**Lucian**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Lucian,-El-Destello-Purificador) obtiene 60/65/70/75/80 de velocidad de movimiento durante 1 segundo.
+[**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza la linterna hacia una ubicación. Si un aliado hace clic sobre ella, [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) atraerá a ambos hacia él. La linterna otorga un escudo que dura 4 segundos y absorbe hasta 60/100/140/180/220 (+0) de daño a [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) y a un aliado si están cerca de ella. El valor del escudo progresa según la cantidad de almas que [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) haya recogido.
 
 ## E: Persecución implacable ![e](http://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianE.png)
 
