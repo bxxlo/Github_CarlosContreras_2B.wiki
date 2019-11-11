@@ -31,13 +31,15 @@ Este [**enlace**](https://universe.leagueoflegends.com/es_ES/champion/thresh/) m
 
 [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) lanza la linterna hacia una ubicación. Si un aliado hace clic sobre ella, [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) atraerá a ambos hacia él. La linterna otorga un escudo que dura 4 segundos y absorbe hasta 60/100/140/180/220 (+ % de [**almas**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#pasiva-condenaci%C3%B3n-) recogidas) de daño a [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) y a un aliado si están cerca de ella. El valor del escudo progresa según la cantidad de [**almas**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#pasiva-condenaci%C3%B3n-) que [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) haya recogido.
 
-## E: Persecución implacable ![e](http://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/LucianE.png)
+## E: Despellejar ![e](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/ThreshE.png)
 
-**Coste**: 40/30/20/10/0 Maná
+**Coste**:  60/65/70/75/80 Maná
 
-**Alcance**: 445 unidades
+**Alcance**: 500 unidades
 
+**Pasiva:** Los ataques básicos de [**Thresh**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable) infligen daño mágico adicional, lo que se acumula cuando no ataca (total de [**almas**](https://github.com/bxxlo/Github_CarlosContreras_2B/wiki/Thresh,-El-Carcelero-Implacable#pasiva-condenaci%C3%B3n-) recolectadas más un máximo de hasta un 100/125/150/175/200% del daño de ataque total).
 
+**Activa:** Inflige 65/95/125/155/185 (+40% Poder de Habilidad) de daño mágico en una línea que comienza detrás de él. Los enemigos alcanzados se ven empujados en la dirección del movimiento, para luego quedar ralentizados un 20/25/30/35/40% durante 1 segundo. Si se lanza hacia adelante, empuja; si se lanza hacia atrás, tira hacia él.
 
 ## R: La caja ![r](https://ddragon.leagueoflegends.com/cdn/9.22.1/img/spell/ThreshRPenta.png)
 
